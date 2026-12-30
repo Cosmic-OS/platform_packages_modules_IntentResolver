@@ -25,5 +25,5 @@
     android:layout_marginTop="8dp"
     android:layout_marginHorizontal="@dimen/chooser_edge_margin_normal"
     android:layout_marginBottom="10dp"
-    android:background="@color/materialColorSurfaceContainerHighest" />
+    android:background="@color/glass_chip" />
 

@@ -17,6 +17,7 @@
   NOTE: You might also want to edit: packages/SystemUI/res/values-night/colors.xml
   -->
 <resources>
+    <color name="glass_chip">#24F6F4F2</color>
 
     <color name="chooser_row_divider">@*android:color/list_divider_color_dark</color>
     <color name="chooser_gradient_background">@*android:color/loading_gradient_background_color_dark</color>

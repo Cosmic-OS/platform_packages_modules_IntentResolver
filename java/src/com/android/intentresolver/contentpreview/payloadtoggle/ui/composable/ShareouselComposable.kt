@@ -93,14 +93,13 @@ fun Shareousel(viewModel: ShareouselViewModel) {
     } else {
         Spacer(
             Modifier.height(dimensionResource(R.dimen.chooser_preview_image_height_tall) + 64.dp)
-                .background(MaterialTheme.colorScheme.surfaceContainer)
         )
     }
 }
 
 @Composable
 private fun Shareousel(viewModel: ShareouselViewModel, keySet: PreviewsModel) {
-    Column(modifier = Modifier.background(MaterialTheme.colorScheme.surfaceContainer).padding()) {
+    Column {
         PreviewCarousel(keySet, viewModel)
         Spacer(Modifier.height(8.dp))
         ActionCarousel(viewModel)
@@ -369,7 +368,7 @@ private fun PlaceholderBox(aspectRatio: Float) {
         modifier =
             Modifier.fillMaxHeight()
                 .aspectRatio(aspectRatio)
-                .background(color = MaterialTheme.colorScheme.surfaceContainerHigh)
+                .background(color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.14f))
     )
 }
 
@@ -432,7 +431,7 @@ private fun ShareouselAction(
         shape = RoundedCornerShape(1000.dp), // pill shape.
         colors =
             AssistChipDefaults.assistChipColors(
-                containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                containerColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.14f),
                 labelColor = MaterialTheme.colorScheme.onSurface,
                 leadingIconContentColor = MaterialTheme.colorScheme.onSurface,
             ),
