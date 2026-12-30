@@ -69,7 +69,7 @@
         app:layout_alwaysShow="true"
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="@color/materialColorSurfaceContainer"
+        android:background="@color/chooser_grid_layout_background"
         android:foreground="?android:attr/dividerVertical" />
 
     <FrameLayout
@@ -77,7 +77,7 @@
         android:visibility="gone"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/materialColorSurfaceContainer"/>
+        android:background="@color/chooser_grid_layout_background"/>
 
     <TabHost
         android:id="@+id/profile_tabhost"
@@ -86,7 +86,7 @@
         android:layout_alignParentTop="true"
         android:layout_centerHorizontal="true"
         android:accessibilityTraversalAfter="@android:id/title"
-        android:background="@color/materialColorSurfaceContainer">
+        android:background="@color/chooser_grid_layout_background">
         <LinearLayout
             android:orientation="vertical"
             android:layout_width="match_parent"
@@ -116,13 +116,13 @@
         android:layout_height="wrap_content"
         app:layout_alwaysShow="true"
         android:orientation="vertical"
-        android:background="@color/materialColorSurfaceContainer"
+        android:background="@color/chooser_grid_layout_background"
         app:layout_ignoreOffset="true">
         <View
             android:id="@+id/resolver_button_bar_divider"
             android:layout_width="match_parent"
             android:layout_height="1dp"
-            android:background="@color/materialColorSurfaceContainer"
+            android:background="@color/chooser_grid_layout_background"
             android:foreground="?android:attr/dividerVertical" />
         <LinearLayout
             android:id="@+id/button_bar"

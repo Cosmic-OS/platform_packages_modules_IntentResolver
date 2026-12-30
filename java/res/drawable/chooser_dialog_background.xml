@@ -15,7 +15,7 @@
   ~ limitations under the License.
   -->
 
-<shape android:shape="rectangle" xmlns:android="http://schemas.android.com/apk/res/android">
-    <corners android:radius="?android:attr/dialogCornerRadius" />
-    <solid android:color="?android:attr/colorBackgroundFloating" />
-</shape>
+<com.android.internal.graphics.drawable.GlassDialogDrawable android:shape="rectangle" xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@*android:dimen/config_dialogCornerRadius" />
+    <solid android:color="@color/materialColorSurfaceContainer" />
+</com.android.internal.graphics.drawable.GlassDialogDrawable>

@@ -150,7 +150,7 @@
         app:layout_alwaysShow="true"
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="@color/materialColorSurfaceContainer"
+        android:background="@color/chooser_grid_layout_background"
         android:foreground="?android:attr/dividerVertical" />
 
     <FrameLayout
@@ -159,7 +159,7 @@
         android:visibility="gone"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/materialColorSurfaceContainer"/>
+        android:background="@color/chooser_grid_layout_background"/>
 
     <TabHost
         app:layout_alwaysShow="true"
@@ -168,7 +168,7 @@
         android:layout_height="wrap_content"
         android:layout_alignParentTop="true"
         android:layout_centerHorizontal="true"
-        android:background="@color/materialColorSurfaceContainer">
+        android:background="@color/chooser_grid_layout_background">
         <LinearLayout
             android:orientation="vertical"
             android:layout_width="match_parent"
@@ -183,7 +183,7 @@
                 android:visibility="gone"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
-                android:background="@color/materialColorSurfaceContainer"
+                android:background="@color/chooser_grid_layout_background"
                 android:foreground="?android:attr/dividerVertical"/>
             <FrameLayout
                 android:id="@android:id/tabcontent"
@@ -201,6 +201,6 @@
         app:layout_alwaysShow="true"
         android:layout_width="match_parent"
         android:layout_height="1dp"
-        android:background="@color/materialColorSurfaceContainer"
+        android:background="@color/chooser_grid_layout_background"
         android:foreground="?android:attr/dividerVertical" />
 </com.android.intentresolver.widget.ResolverDrawerLayout>

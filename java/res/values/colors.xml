@@ -25,8 +25,8 @@
     <color name="chooser_action_button_drawable_tint_color">@color/materialColorOnSurface</color>
     <color name="chooser_action_button_text_color">@color/materialColorOnSurface</color>
     <color name="chooser_content_preview_rounded_color">@color/materialColorSurfaceContainerHigh</color>
-    <color name="chooser_grid_layout_background">@color/materialColorSurfaceContainer</color>
-    <color name="chooser_grid_preview_background">@color/materialColorSurfaceContainer</color>
+    <color name="chooser_grid_layout_background">@android:color/transparent</color>
+    <color name="chooser_grid_preview_background">@android:color/transparent</color>
     <color name="chooser_grid_item_text1_color">@color/materialColorOnSurface</color>
     <color name="chooser_grid_item_text2_color">@color/materialColorOnSurfaceVariant</color>
     <color name="content_preview_filename_text_color">@color/materialColorOnSurface</color>
