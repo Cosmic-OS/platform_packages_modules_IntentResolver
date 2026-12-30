@@ -100,4 +100,7 @@
     <dimen name="grid_padding_horizontal_hover">4dp</dimen>
     <dimen name="width_text_image_preview_size">46dp</dimen>
     <!-- END SECTION -->
+
+    <!-- The corners of a sheet of glass, which are those of the system. -->
+    <dimen name="sheet_glass_corner">@*android:dimen/config_bottomDialogCornerRadius</dimen>
 </resources>

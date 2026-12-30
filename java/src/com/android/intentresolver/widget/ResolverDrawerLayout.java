@@ -1127,8 +1127,7 @@ public class ResolverDrawerLayout extends ViewGroup {
         if (header != null) {
             // A sheet goes on below the edge of the screen, where its lower corners are out of sight.
             final int bottom = end != null ? end.getBottom() : getHeight() + header.getHeight()
-                    + getResources().getDimensionPixelSize(
-                            com.android.internal.R.dimen.config_bottomDialogCornerRadius);
+                    + getResources().getDimensionPixelSize(R.dimen.sheet_glass_corner);
             mGlass.setBounds(header.getLeft(), header.getTop(), header.getRight(), bottom);
             mGlass.draw(canvas);
         }
